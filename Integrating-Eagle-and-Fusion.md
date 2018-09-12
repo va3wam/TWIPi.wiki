@@ -1,0 +1,1 @@
+This is a great article that walks you through how to seamlessly share PCB board designs in EagleCAD with models designed in Fusion 360: Please click [HERE](https://www.autodesk.com/products/eagle/blog/fusion-360-integration-eagle/)
