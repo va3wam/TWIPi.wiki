@@ -10,7 +10,7 @@ After a spirited attempt at building a BallBot (see history below), we realized 
 We are now on our fourth generation of two wheeled inverted pendulum robots. A brief summary of each generation is as follows: 
 
 ### BallBOT (Pre-Segbot)
-![BallBOT](https://github.com/va3wam/TWIPi/blob/master/ballBOT.JPG#fixorientation) 
+![BallBOT](https://github.com/va3wam/TWIPi/blob/master/ballBOT.JPG #fixorientation) 
 <img src="https://github.com/va3wam/TWIPi/blob/master/ballBOT.JPG" width="256" height="256" class="rotateimg180" title="BallBOT">
 When we first started out we built a Ballbot using an Arduino Due and Raspberry Pi for hardware and WiFi communication and control. This robot used three DC motors with Omni wheels arranged in a circle that sat atop a basketball. The robot stood about 18 inches tall and consisted of three circular disks. The materials used were plexiglass and brushed aluminum. After an embarrassingly long period of trying we decided that we needed to start with a simpler problem and work our way up to a BallBot. This chassis still exists but has been gutted for parts and no longer functions. We have no plans to resurrect this robot. While it never balanced, it was entertaining to see it try to balance as it shook itself to pieces. 
 
