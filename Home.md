@@ -15,19 +15,18 @@ When we first started out we built a Ballbot using an Arduino Due and Raspberry 
 
 ### SegbotSTEP MARK 1
 <img align="left" src="https://github.com/va3wam/TWIPi/blob/master/img/SegbotStepMARK1.JPG" width="300" height="350">
-![segbotStepMARK1](https://github.com/va3wam/TWIPi/blob/master/SegbotStepMARK1.JPG) 
 The SegbotSTEP went through a number of radical re-designs. The final chassis remains but at this time we had not created our rule about not gutting our old robots when building new ones. For this reason the  final version of this generation of robot chassis is still around but it is missing key parts and does not function. We have no plans to attempt to repair it. This generation was built around an Arduino Due for direct hardware control and a Raspberry pi for WiFi and high-level decision making. This architecture ultimately proved to be too unreliable and we never managed to get the robot to balance for more then a few seconds. There was only ever one chassis at a time but the final iteration of this generation of build was a large plexiglass frame about 18 inches tall. The code for this robot is no longer under development but can be viewed [HERE](https://github.com/va3wam/SegbotSTEP). The Wiki can be viewed [HERE](https://github.com/va3wam/SegbotSTEP/wiki).
 
 ### SegbotSTEP MARK 2
-![SegbotStepMARK2](https://github.com/va3wam/TWIPi/blob/master/SegbotStepMARK2.jpg)<br>
+<img align="left" src="https://github.com/va3wam/TWIPi/blob/master/img/SegbotStepMARK2.jpg" width="300" height="350">
 This is the first robot that actually balanced! We could tune it to work on carpet or non-carpeted floors but not both with the same build. We decided that going forward we would use Arabic rather than roman numerals so the second iteration is known as the SBS-Mark2. We decided to create two copies of this robot chassis so that both developers would have a robot to play around with (though we never really had two working at any one time as it turned out). The frame is made of wood and stands 12 inches tall. It has a large 14VDC battery from a power tool mounted on top. This is the first robot that balanced on its own and we learned a great deal during its development. The goal of this generation of robot was to get the main coding practices sorted out as well as to establish wire-free control. The SBS-Mark2 was built around the Espressif ESP8266 SOC and allowed us to have all the functionality we were after with the SegbotSTEP but with a far less complex architecture. This code base is no longer under development but you can see it [HERE](https://github.com/va3wam/SBS-MARK2). We did not maintain an active project task list for the Mark2. We did create a rather sparse Wiki page can be seen [HERE](https://github.com/va3wam/SBS-MARK2/wiki). The Mark2 has a separate Java based client called the SBSControlCenter. The code is located [HERE](https://github.com/va3wam/SBSControlCenter)
 
 ### SegbotSTEP MARK 3
-![SegbotStepMARK3](https://github.com/va3wam/TWIPi/blob/master/SegbotStepMARK3.jpg)<br>
+<img align="left" src="https://github.com/va3wam/TWIPi/blob/master/img/SegbotStepMARK3.jpg" width="300" height="350">
 This version never made it past the proto board stage and served purely t port the Arduino code from the ESP128 to the ESP32 SOC. The repository for this iteration is located [HERE](https://github.com/va3wam/SBSMark3) 
 
 ### TWIPi
-![TWIPi](https://github.com/va3wam/TWIPi/blob/master/TWIPi.jpg)<br>
+<img align="left" src="https://github.com/va3wam/TWIPi/blob/master/img/TWIPi.jpg" width="300" height="350">
 This is the current iteration of robot and is the subject of this repository. In this version we will use the Espressif ESP32 SOC as well as move to self milled PCBs and robot chassis. The goal of this phase of our ongoing journey is to continue to develop our maker capabilities and allow for modular battery and motor attachments. The purpose of the modular design is to allow us to assess which hardware best suits our design needs. Beyond balancing we have no further goal for this version of robot. We will be revisiting the remote Java command centre client to refine the JSON based messaging protocol first developed during the SBSMark2 development. We plan to have a proper Wiki page, which you are now reading, in order to document our learning to date. Full details on our approach and progress can be found elsewhere in this wiki. 
 
  
