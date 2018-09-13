@@ -1,5 +1,5 @@
 # PCB Overview
-TWIPi has two PCBs which we refer to as the "main board" and the "peripheral board". The boards are designed in EagleCAD and the schematics and board layout files can be viewed ![here](https://github.com/va3wam/TWIPi/tree/master/EagleCAD/src)
+TWIPi has two PCBs which we refer to as the "main board" and the "peripheral board". The boards are designed in EagleCAD and the schematics and board layout files can be viewed [here](https://github.com/va3wam/TWIPi/tree/master/EagleCAD/src)
 
 # Main PCB
 The main board handles all the logic for the robot. The board contains the following main components. 
