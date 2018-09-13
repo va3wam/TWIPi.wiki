@@ -12,3 +12,22 @@ Note that the TWIPi Command Centre was developed using the Eclipse IDE and these
 * Learn about the menu application bar by clicking [HERE](http://esus.com/creating-a-jface-applicationwindow-with-menubar/).
 * Helpful GUI stuff is located [HERE](https://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjface%2Fwindow%2FApplicationWindow.html).
 
+This is a Java remote control client for the [SBSMark3 robot](https://github.com/va3wam/SBSMark3).
+
+
+## Getting Started
+
+Copy this repository into your Java development tree. 
+
+### Prerequisites
+
+This code base contains Java code that has not been compiled and only runs inside the Java 
+development framework.
+
+The following additional libraries are used:
+* Java-websockets-1.3.5.jar
+* jcommmon-1.0.23.jar
+* jfreechart-1.0.19.jar
+* json-simple-1.1.1.jar
+
+
