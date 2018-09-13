@@ -9,10 +9,6 @@ Install Fusion 360
 # PCB and Robot Chassis Creation
 Use PATHPILOT and a Tormach mill
 
-_————————
-
-This page documents the tool chain we are using to develop the SBSMark3 robot. We are using Visual Studio Code with the PlatformIO plugin to develop Arduino C++ code that runs on top of FreeRTOS. The development board we are using is Adafruit ESP32 Feather, meaning that the Espressif ESP-WROOM-32 SOC is at the core of our circuit architecture. On the journey to select this tool chain we played with a few other development tool chain options that we have currently elected to not use but make mention of below.
-
 # Visual Studio Code
 If you want to use the same tool chain that we are using to develop the TWIPi code then install VSC. Note that we have used both Windows and Mac and both seem to work just fine.
 
