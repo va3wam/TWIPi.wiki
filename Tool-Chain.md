@@ -11,14 +11,16 @@ Use PATHPILOT and a Tormach mill
 
 # TWIPi code
 If you want to use the same tool chain that we are using to develop the TWIPi code then install VSC and then install  couple of plug-ins. Note that we have used VSC on both Windows and Mac and both seem to work just fine.
+
+# Visual Studio Code
+The C++ code that handles the robot's logic is being developed using VSC. This section describes how we set up and configured VSC.
+
+# Basic SETUP steps
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Start Visual Studio Code 
 * Add the plugin Native Debug
 * Add the plugin PlatformIO
 * Install git when prompted to do so
-
-#Visual Studio Code
-The C++ code that handles the robot's logic is being developed using VSC. This section describes how we set up and configured VSC.
 
 ## Visual studio error #543 
 When using VS as an IDE and compiling gcc/g++ projects such as for ESP8266, VS Intellisense puts out errors. These are all related to differences between VS idea of c/c++ and those of gcc/Clang. Eg. asm, attribute etc. The actual compile works fine.
