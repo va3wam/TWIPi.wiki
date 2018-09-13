@@ -15,7 +15,7 @@ If you want to use the same tool chain that we are using to develop the TWIPi co
 # Visual Studio Code
 The C++ code that handles the robot's logic is being developed using VSC. This section describes how we set up and configured VSC.
 
-# Basic SETUP steps
+## Basic Setup steps
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Start Visual Studio Code 
 * Add the plugin Native Debug
@@ -40,9 +40,9 @@ Here are some handy articles about installing the GIT plug-in for VSC.
 * [git & VSC](https://code.visualstudio.com/docs/editor/versioncontrol)
 * [git documents](https://git-scm.com/doc)
 
-## Set up editor as VSC
+### Set up editor as VSC
 ``$ git config --global core.editor "/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code"``
-## Check config 
+### Check config 
 ``$ git config --list``
 ``filter.lfs.process=git-lfs filter-process``
 ``filter.lfs.required=true``
