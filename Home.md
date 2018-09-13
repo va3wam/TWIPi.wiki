@@ -24,7 +24,7 @@ This is the first robot that actually balanced! We could tune it to work on carp
 
 ### SegbotSTEP MARK 3
 <img align="right" src="https://github.com/va3wam/TWIPi/blob/master/img/SegbotStepMARK3.jpg" width="300" height="350">
-This version never made it past the proto board stage and served purely t port the Arduino code from the ESP128 to the ESP32 SOC. The repository for this iteration is located <a href="https://github.com/va3wam/SBSMark3">here</a>
+This version never made it past the bread board stage and served purely as a means to port the Arduino code from the ESP128 to the ESP32 SOC. A number of chnages to the JSON messaging format were implemented and this broke backwards compatibility for the Command Console, meaning that from this point on the Command Console no longer worked with the earlier versions of the robot. At this time we were also starting to make the move from manually created PCBs and robot chassis to properly designed and milled hardware components. Much of the work done during this phase was learning Fusion 360, EagleCAD, Pathpilot as well as how to use the Tormach 770 PCNC vertical mill. The repository for this iteration is located <a href="https://github.com/va3wam/SBSMark3">here</a>
 
 ### TWIPi
 <img align="left" src="https://github.com/va3wam/TWIPi/blob/master/img/TWIPi.jpg" width="300" height="350">
