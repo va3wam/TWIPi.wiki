@@ -13,12 +13,16 @@ I propose enhancing the visualstudio .tpl file to include NMakeForceInclude node
 Here is the [solution](https://github.com/platformio/platformio-core/issues/543) to this issue.
 
 # PlatformIO
-This is a VSC plug-in that we use.
+This is a VSC plug-in that we use to develop the Arduino C++ code that is loaded into the TWIPi robot.
 * Quick start [link](http://docs.platformio.org/en/latest/ide/vscode.html#quick-start)
 * Configuration [link](https://community.platformio.org/t/the-esp32-platformio-is-a-game-changer/3194)
 * Platform.io and esp-if [link](http://www.instructables.com/id/Develop-ESP32-With-PlatformIO-IDE/)
 * About [IntelliSense](https://msdn.microsoft.com/en-us/library/hcw1s69b.aspx)
 *** Intellisense is not correct out of the box. Check this [out](https://community.platformio.org/t/the-esp32-)
+
+# Java Extension Pack
+These are the VSC plug-ins that we use to develop the Java code that is loaded onto your PC to communicate with the TWIPi robot.
+* Need to document the installation steps here
 
 # GIT on MAC
 Here are some handy articles about installing the GIT plug-in for VSC.
