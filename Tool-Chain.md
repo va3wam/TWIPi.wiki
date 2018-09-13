@@ -9,7 +9,7 @@ Install Fusion 360
 # PCB and Robot Chassis Creation
 Use PATHPILOT and a Tormach mill
 
-# TWIPi Code
+# TWIPi Robot Code
 The TWIPi robot code is written in C++ using Microsoft VSC. If you want to use the same tool chain that we are using to develop the TWIPi code then install VSC and then install  couple of plug-ins. Note that we have used VSC on both Windows and Mac and both seem to work just fine. Full details on our configuration and set up of VSC can be found [here](https://github.com/va3wam/TWIPi/wiki/Visual-Source-Code). The TWIPi robot code can be found [here](https://github.com/va3wam/TWIPi/tree/master/code/Arduino/src).
 
 # TWIPi Command Console Code
