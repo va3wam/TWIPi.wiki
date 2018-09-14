@@ -28,10 +28,13 @@ These are the VSC plug-ins that we use to develop the Java code that is loaded o
 Here are some handy articles about installing the GIT plug-in for VSC.
 * [git & VSC](https://code.visualstudio.com/docs/editor/versioncontrol)
 * [git documents](https://git-scm.com/doc)
-* After coming back from a break and trying to integrate VSC with GIT I use the article [here](https://apple.stackexchange.com/questions/93002/how-to-use-the-homebrew-installed-git-on-mac). It taught me about the two handiest commands for set up of GIT...
-<p>
-`` which git (tells you the path for the GIT executable)``
-`` git --version (tells you the current version of GIT that you are running`` 
+* After coming back from a break and trying to integrate VSC with GIT I use the article [here](https://apple.stackexchange.com/questions/93002/how-to-use-the-homebrew-installed-git-on-mac). It taught me about the two handiest commands for set up of GIT.
+
+## GIT Path 
+`` which git``
+
+## GIT Version
+`` git --version`` 
 
 ## Set up editor as VSC
 ``$ git config --global core.editor "/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code"``
