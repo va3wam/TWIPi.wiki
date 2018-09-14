@@ -7,11 +7,6 @@ The C++ code that handles the robot's logic is being developed using VSC. This s
 * Add the plugin PlatformIO
 * Install git when prompted to do so
 
-# Visual studio error #543 
-When using VS as an IDE and compiling gcc/g++ projects such as for ESP8266, VS Intellisense puts out errors. These are all related to differences between VS idea of c/c++ and those of gcc/Clang. Eg. asm, attribute etc. The actual compile works fine.
-I propose enhancing the visualstudio .tpl file to include NMakeForceInclude node in the generated .vxcproj file. This item should point to an include file that is part of the platformio package somewhere.
-Here is the [solution](https://github.com/platformio/platformio-core/issues/543) to this issue.
-
 # PlatformIO
 This is a VSC plug-in that we use to develop the Arduino C++ code that is loaded into the TWIPi robot.
 * Quick start [link](http://docs.platformio.org/en/latest/ide/vscode.html#quick-start)
@@ -28,17 +23,20 @@ These are the VSC plug-ins that we use to develop the Java code that is loaded o
 Here are some handy articles about installing the GIT plug-in for VSC.
 * [git & VSC](https://code.visualstudio.com/docs/editor/versioncontrol)
 * [git documents](https://git-scm.com/doc)
-* After coming back from a break and trying to integrate VSC with GIT I use the article [here](https://apple.stackexchange.com/questions/93002/how-to-use-the-homebrew-installed-git-on-mac). It taught me about the two handiest commands for set up of GIT.
 
 ## GIT Path 
+In a terminal session on your MAC type
 `` which git``
 
 ## GIT Version
+In a terminal session on your MAC type
 `` git --version`` 
 
 ## Set up editor as VSC
+In a terminal session on your MAC type
 ``$ git config --global core.editor "/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code"``
 ## Check config 
+In a terminal session on your MAC type
 ``$ git config --list``
 ``filter.lfs.process=git-lfs filter-process``
 ``filter.lfs.required=true``
@@ -47,5 +45,8 @@ Here are some handy articles about installing the GIT plug-in for VSC.
 ``user.name=xxxxx``
 ``user.email=xxxxx``
 ``core.editor=/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code``
+
+
+
 
   
