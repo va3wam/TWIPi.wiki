@@ -44,8 +44,8 @@ Here are some handy articles about installing the GIT plug-in for VSC.
 ``filter.lfs.required=true``
 ``filter.lfs.clean=git-lfs clean -- %f``
 ``filter.lfs.smudge=git-lfs smudge -- %f``
-``user.name=va3wam``
-``user.email=va3wam@gmail.com``
+``user.name=xxxxx``
+``user.email=xxxxx``
 ``core.editor=/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code``
 
   
