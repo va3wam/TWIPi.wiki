@@ -1,1 +1,1 @@
-Clear vision achieved through patience and persitence
+Clear vision achieved through patience and persistence
