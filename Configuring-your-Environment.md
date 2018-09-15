@@ -7,7 +7,7 @@ I used these <a href="https://www.theregister.co.uk/2015/12/07/visual_studio_cod
 * In the same terminal session type the command ``git config --global user.name x `` (where x is your github ID). This is what git uses to attach your identity to your submissions. 
 * Click on the Source Control icon located along the left side of the VCS window. 
 * Click on the little Initialize Repository icon at the top of the tool bar
-* Navigate to the TWIPi directory you just pulled from GitHUB
+* Navigate to the TWIPi directory you just pulled from GitHUB and click create repository
 
 
  
