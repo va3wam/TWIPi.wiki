@@ -6,4 +6,5 @@ Welcome to the TWIPi wiki! We have split things into the three high level catego
 <li> TWIPi Command Centre </li>
 <li> Development Tools </li>
 </ul>
+<p>
 Please use the wiki directory on the right to navigate to whatever topic is of interest to you. 
