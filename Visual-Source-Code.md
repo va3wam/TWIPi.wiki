@@ -1,5 +1,7 @@
 The C++ code that handles the robot's logic is being developed using VSC. This section describes how we set up and configured VSC.
 
+``NOTE: all Arduino (C++) files should have the extension .INO not .CPP to ensure proper compiling in PlatformIO``
+
 # Basic Setup steps
 * Install [Visual Studio Code](https://code.visualstudio.com/download)
 * Start Visual Studio Code 
