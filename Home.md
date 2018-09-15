@@ -1,6 +1,6 @@
 <img align="right" src="https://github.com/va3wam/TWIPi/blob/master/img/TWIPi%20Full%20Assembly%20v11.jpg" width="300" height="350">
 Welcome to the TWIPi wiki! We have split things into the three high level categories as follows:
-
+<p>
 * TWIPi robot
 * TWIPi Command Centre
 * Development Tools
