@@ -9,5 +9,8 @@ I used these <a href="https://www.theregister.co.uk/2015/12/07/visual_studio_cod
 * Click on the little Initialize Repository icon at the top of the tool bar
 * Navigate to the TWIPi directory you just pulled from GitHUB and click create repository
 
+# Set up PlatformIO
+NOTE: This plugin has specific ideas about how it wants directories structured so in order to make things look the way we want in GitHUB it is necessary to have our Arduino and Java directories contain the work TWIPi.
+
 
  
