@@ -1,3 +1,4 @@
+`` Pleaae note that this page reflects how things have worked up until now. We are in the process of evaluating how we wish to move forward with the Command Console so all of this information may change. ``
 TWIPi has a generic JSON messaging interface that allows any client to connect to it. At present there are two flavours of client that we have written.
 
 # Javascript Client
