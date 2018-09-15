@@ -1,1 +1,1 @@
-Welcome to the TWIPi wiki!
+Welcome to the TWIPi wiki! This is the fourth generation of the robot being developed by a couple of tinkering retired guys. Our ultimate goal is to build a robot that balances on top of a ball with three Omni wheels (referred to as our BallBot) but that is a tricky goal so we started with a more modest goal. We have developed a Two Wheeled Inverted Pendulum (TWIP) robot, which we referred to as the SegbotSTEP for the first three iterations of our project. We have now renamed the robot series to better reflect the type of robot we have made. 
