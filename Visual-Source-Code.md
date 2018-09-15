@@ -21,6 +21,7 @@ These are the VSC plug-ins that we use to develop the Java code that is loaded o
 
 # GIT on MAC
 Here are some handy articles about installing the GIT plug-in for VSC.
+* [GIT cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf) 
 * [git & VSC](https://code.visualstudio.com/docs/editor/versioncontrol)
 * [git documents](https://git-scm.com/doc)
 
