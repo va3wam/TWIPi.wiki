@@ -1,4 +1,4 @@
-Once you have installed Visual Studio Code using these <instructions>(https://github.com/va3wam/TWIPi/wiki/Installing-Visual-Source-Code-and-Plugins) you need to configure your environment. Here is what I did and I encourage you to do the same. Note these instructions were done on a macOS High Sierra system.
+Once you have installed Visual Studio Code using these <instructions> (https://github.com/va3wam/TWIPi/wiki/Installing-Visual-Source-Code-and-Plugins) you need to configure your environment. Here is what I did and I encourage you to do the same. Note these instructions were done on a macOS High Sierra system.
 
 # Set up GIT
 I used these <instructions>(https://www.theregister.co.uk/2015/12/07/visual_studio_code_git_integration/) to guide me through these steps.
