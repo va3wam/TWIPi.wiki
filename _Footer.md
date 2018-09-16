@@ -1,2 +1,2 @@
 Clear vision achieved through patience and persistence<br>
-(Successful implementation achieved through stubbornness, plagiarism, learning things the hard way, trial & error)
+(Successful implementation achieved through stubbornness, plagiarism, learning things the hard way, & trial & error)
