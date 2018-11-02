@@ -5,6 +5,7 @@ Welcome to the TWIPi wiki! We have split things into high level categories as fo
 <li> TWIPi robot </li>
 <li> TWIPi Command Centre </li>
 <li> Development Tools </li>
+<li> PathPilot </li>
 <li> WIKI notes </li>
 </ul>
 <p>
